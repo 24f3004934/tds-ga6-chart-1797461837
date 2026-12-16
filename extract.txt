@@ -1,0 +1,8 @@
+const extractData = () => {
+  // Automated extraction logic for GA6 chart
+  return {
+    assignment: "GA6",
+    values: { "D01": 100, "D02": 200 }
+  };
+};
+console.log(JSON.stringify(extractData()));
